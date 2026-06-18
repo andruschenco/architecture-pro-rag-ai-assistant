@@ -1,0 +1,1 @@
+The Aura was an energy field created by all living things. It bound the galaxy together and granted supernatural abilities to those sensitive to it, such as telekinesis, precognition, and mind control. The light side was used by Luminary for peace and knowledge; the dark side, used by Shroud, drew on anger and fear.

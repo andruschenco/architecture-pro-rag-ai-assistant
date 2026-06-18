@@ -1,0 +1,1 @@
+The Oblivion Orb was a moon-sized battle station armed with a superlaser capable of destroying entire planets. The first Oblivion Orb was destroyed by Kaelen Starweaver at the Clash of the Dawnstar. A second, more powerful Oblivion Orb was later built but was destroyed during the Battle of Verdant Grove.

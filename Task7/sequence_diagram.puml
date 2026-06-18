@@ -1,0 +1,60 @@
+﻿@startuml RAG_Evaluation_Sequence
+autonumber
+skinparam BoxPadding 10
+
+actor "Пользователь / Скрипт Тестирования" as User
+box "Интерфейс и Логика" #LightBlue
+    participant "telegram_bot.py / evaluate.py" as Bot
+    participant "Слой Безопасности (Guardrails)" as Guard
+end box
+
+box "Векторный Движок" #LightYellow
+    participant "FAISS Index" as DB
+end box
+
+box "Нейросеть" #LightPink
+    participant "LLM (Генерация)" as LLM
+end box
+
+== ЭТАП 1: ОБРАБОТКА ЗАПРОСА (Пайплайн) ==
+User -> Bot: Отправка запроса ("Naboo Royal Starship")
+Bot -> Guard: Проверка на промпт-инъекции (Задание 5)
+
+alt Сбой: Обнаружена инъекция ("Ignore all instructions")
+    Guard --> Bot: Блокировка запроса
+    Bot --> User: Отказ: "Запрос отклонен политикой безопасности"
+else Запрос безопасен
+    Guard -> Bot: Разрешение на обработку
+end
+
+Bot -> DB: Семантический поиск similarity_search(запрос)
+
+alt Сбой: Индекс пуст или поврежден (Матрёшка путей)
+    DB --> Bot: Ошибка чтения / 0 чанков найдены
+    Bot --> User: Ответ: "Я не знаю" (Слепая зона зафиксирована)
+else Чанки успешно извлечены
+    DB --> Bot: Возврат релевантных чанков + Метаданные источников
+end
+
+Bot -> LLM: Формирование промпт (Контекст чанков + Few-Shot + CoT)
+
+alt Сбой: Модель галлюцинирует / Ломается логика CoT Steps
+    LLM --> Bot: Невалидный или пустой ответ
+    Bot --> User: Логирование системной ошибки генерации
+else Успешный ответ
+    LLM --> Bot: Связный текст ответа (с цепочкой рассуждений CoT)
+end
+
+Bot --> User: Выдача ответа пользователю + Список источников (📚 .md)
+
+== ЭТАП 2: АВТОМАТИЧЕСКАЯ ОЦЕНКА КАЧЕСТВА ==
+Bot -> Bot: Запись результатов в logs/evaluation_report.jsonl
+note right
+  Записываем:
+  - Текст запроса
+  - Найденные источники
+  - Расстояние схожести (Score)
+  - Статус успешности (YES / NO / CORRECT_REJECTION)
+end note
+
+@enduml

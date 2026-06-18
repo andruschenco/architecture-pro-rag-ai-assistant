@@ -1,0 +1,1 @@
+Gurrak the Slug was a powerful crime lord operating from Dunehold. He controlled a vast criminal empire and employed bounty hunters like Rylan Crosshunter. Jaxx Renn owed him a debt, leading to conflicts with the Rebels. Jabba was strangled by Seraphina Moonshadow during an attempt to rescue Han.

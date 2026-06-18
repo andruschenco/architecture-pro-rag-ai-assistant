@@ -1,0 +1,1 @@
+Torben Lightseeker was a Luminary Master who trained Anakin Skywalker. After Anakin's fall, he defeated him on Pyroscorch and hid on Dunehold to watch over Luke. He taught Luke the basics of The Aura and sacrificed himself in a duel with Vorlag Darkshadow, becoming one with The Aura. His guidance continued as a spirit, advising Luke in his quest to become a Luminary.

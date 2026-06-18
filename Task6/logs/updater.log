@@ -1,0 +1,396 @@
+2026-06-18 09:35:30,357 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 09:35:30,622 - INFO - No device provided, using cpu
+2026-06-18 09:35:35,198 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:35,347 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:35,584 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:35,686 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:35,694 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-06-18 09:35:35,881 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:35,992 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:36,212 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:36,218 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-18 09:35:36,351 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-06-18 09:35:36,575 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:36,684 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:36,865 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:36,960 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:37,136 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 09:35:37,312 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:37,391 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:38,547 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 09:35:39,222 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 09:35:39,434 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 09:35:39,607 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 09:35:40,092 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:40,240 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:40,455 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:40,544 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:40,765 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:40,842 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:41,106 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:41,208 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:41,434 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-06-18 09:35:41,614 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-06-18 09:35:42,098 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 09:35:42,215 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-06-18 09:35:42,407 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-06-18 09:35:42,430 - INFO - Updater запущен
+2026-06-18 09:35:42,447 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 09:35:42,449 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 09:35:43,110 - INFO - Запрос по ID 64 (species) вернул 404. База ищет дальше...
+2026-06-18 09:35:43,113 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/64/ 
+2026-06-18 09:35:43,845 - INFO - Запрос по ID 63 (species) вернул 404. База ищет дальше...
+2026-06-18 09:35:43,858 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/63/ 
+2026-06-18 09:35:43,869 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 09:35:49,078 - INFO - Loading faiss with AVX2 support.
+2026-06-18 09:35:49,081 - INFO - Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-06-18 09:35:49,083 - INFO - Loading faiss.
+2026-06-18 09:35:49,777 - INFO - Successfully loaded faiss.
+2026-06-18 09:35:49,834 - INFO - Индекс перестроен: 47 чанков, 47 файлов
+2026-06-18 09:35:49,837 - INFO - === ЦИКЛ ЗАВЕРШЁН за 7.39 сек ===
+2026-06-18 09:35:49,841 - INFO - Ожидание 2 мин.
+2026-06-18 09:37:57,396 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 09:37:57,398 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 09:37:57,975 - INFO - Запрос по ID 77 (species) вернул 404. База ищет дальше...
+2026-06-18 09:37:57,978 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/77/ 
+2026-06-18 09:37:58,595 - INFO - Шифрованная статья сохранена: Kaleesh.md
+2026-06-18 09:37:59,606 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 09:38:04,703 - INFO - Индекс перестроен: 48 чанков, 48 файлов
+2026-06-18 09:38:04,706 - INFO - === ЦИКЛ ЗАВЕРШЁН за 7.31 сек ===
+2026-06-18 09:38:04,709 - INFO - Ожидание 2 мин.
+2026-06-18 09:40:12,265 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 09:40:12,267 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 09:40:18,756 - INFO - Запрос по ID 45 (starships) вернул 404. База ищет дальше...
+2026-06-18 09:40:18,759 - INFO - > URL Запроса  https://swapi.py4e.com/api/starships/45/ 
+2026-06-18 09:40:19,341 - INFO - Запрос по ID 52 (species) вернул 404. База ищет дальше...
+2026-06-18 09:40:19,349 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/52/ 
+2026-06-18 09:40:19,361 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 09:40:24,497 - INFO - Индекс перестроен: 48 чанков, 48 файлов
+2026-06-18 09:40:24,500 - INFO - === ЦИКЛ ЗАВЕРШЁН за 12.24 сек ===
+2026-06-18 09:40:24,503 - INFO - Ожидание 2 мин.
+2026-06-18 13:38:19,812 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:38:19,821 - INFO - No device provided, using cpu
+2026-06-18 13:38:35,908 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:38:35,914 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:39:17,995 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:39:18,003 - INFO - No device provided, using cpu
+2026-06-18 13:39:34,083 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:39:34,088 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:40:14,428 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:40:14,441 - INFO - No device provided, using cpu
+2026-06-18 13:40:30,542 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:40:30,545 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:41:15,430 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:41:15,441 - INFO - No device provided, using cpu
+2026-06-18 13:41:31,528 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:41:31,532 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:42:17,912 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:42:17,920 - INFO - No device provided, using cpu
+2026-06-18 13:42:34,030 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:42:34,034 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:43:17,475 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:43:17,487 - INFO - No device provided, using cpu
+2026-06-18 13:43:33,576 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:43:33,583 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:44:20,735 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:44:20,743 - INFO - No device provided, using cpu
+2026-06-18 13:44:36,838 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:44:36,842 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:45:22,235 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:45:22,249 - INFO - No device provided, using cpu
+2026-06-18 13:45:38,370 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:45:38,374 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:46:29,209 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:46:29,224 - INFO - No device provided, using cpu
+2026-06-18 13:46:45,350 - WARNING - '[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-18 13:46:45,355 - WARNING - Retrying in 1s [Retry 1/5].
+2026-06-18 13:47:28,612 - INFO - Загрузка модели эмбеддингов...
+2026-06-18 13:47:28,639 - INFO - No device provided, using cpu
+2026-06-18 13:47:29,010 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:47:29,016 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-18 13:47:29,057 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:29,117 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:29,303 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:47:29,350 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:29,393 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:29,402 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-06-18 13:47:29,577 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:47:29,621 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:29,794 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:47:29,836 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-06-18 13:47:29,886 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-06-18 13:47:30,055 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:47:30,099 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:30,267 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:47:30,307 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:30,353 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:30,539 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 13:47:30,716 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:47:30,760 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:30,803 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-18 13:47:31,226 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-06-18 13:47:31,504 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/xet-read-token/1110a243fdf4706b3f48f1d95db1a4f5529b4d41 "HTTP/1.1 200 OK"
+2026-06-18 13:48:16,388 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 13:48:16,566 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 13:48:16,774 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 13:48:16,949 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-06-18 13:48:17,126 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:17,193 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:18,532 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:18,720 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:29,033 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:29,075 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:29,252 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:29,294 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:29,481 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-06-18 13:48:29,653 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-06-18 13:48:29,831 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:29,871 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt "HTTP/1.1 200 OK"
+2026-06-18 13:48:29,934 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt "HTTP/1.1 200 OK"
+2026-06-18 13:48:30,154 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:30,192 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:30,246 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:30,458 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-06-18 13:48:30,632 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:30,672 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:30,714 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:30,887 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-06-18 13:48:31,311 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-18 13:48:31,350 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:31,394 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-06-18 13:48:31,564 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-06-18 13:48:31,609 - INFO - Updater запущен
+2026-06-18 13:48:31,635 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 13:48:31,637 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 13:48:32,977 - INFO - Шифрованная статья сохранена: Nova_Harrow.md
+2026-06-18 13:48:46,505 - INFO - Запрос по ID 74 (species) вернул 404. База ищет дальше...
+2026-06-18 13:48:46,510 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/74/ 
+2026-06-18 13:48:46,521 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 13:48:54,681 - INFO - Loading faiss with AVX2 support.
+2026-06-18 13:48:54,684 - INFO - Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-06-18 13:48:54,688 - INFO - Loading faiss.
+2026-06-18 13:48:55,109 - INFO - Successfully loaded faiss.
+2026-06-18 13:48:55,185 - INFO - Индекс перестроен: 39 чанков, 39 файлов
+2026-06-18 13:48:55,189 - INFO - === ЦИКЛ ЗАВЕРШЁН за 23.55 сек ===
+2026-06-18 13:48:55,193 - INFO - Ожидание 2 мин.
+2026-06-18 13:50:55,165 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 13:50:55,167 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 13:50:57,039 - INFO - Запрос по ID 58 (vehicles) вернул 404. База ищет дальше...
+2026-06-18 13:50:57,043 - INFO - > URL Запроса  https://swapi.py4e.com/api/vehicles/58/ 
+2026-06-18 13:50:57,859 - INFO - Запрос по ID 85 (planets) вернул 404. База ищет дальше...
+2026-06-18 13:50:57,863 - INFO - > URL Запроса  https://swapi.py4e.com/api/planets/85/ 
+2026-06-18 13:50:57,871 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 13:51:07,117 - INFO - Индекс перестроен: 39 чанков, 39 файлов
+2026-06-18 13:51:07,121 - INFO - === ЦИКЛ ЗАВЕРШЁН за 11.96 сек ===
+2026-06-18 13:51:07,130 - INFO - Ожидание 2 мин.
+2026-06-18 13:53:07,102 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 13:53:07,105 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 13:53:09,568 - INFO - Шифрованная статья сохранена: Vulptereen.md
+2026-06-18 13:53:12,696 - INFO - Шифрованная статья сохранена: Corporate_Alliance_tank_droid.md
+2026-06-18 13:53:13,740 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 13:53:33,408 - INFO - Индекс перестроен: 41 чанков, 41 файлов
+2026-06-18 13:53:33,415 - INFO - === ЦИКЛ ЗАВЕРШЁН за 26.31 сек ===
+2026-06-18 13:53:33,420 - INFO - Ожидание 2 мин.
+2026-06-18 13:55:33,391 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 13:55:33,399 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 13:55:34,646 - INFO - Шифрованная статья сохранена: Ojom.md
+2026-06-18 13:55:37,620 - INFO - Шифрованная статья сохранена: TIE_IN_interceptor.md
+2026-06-18 13:55:38,632 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 13:55:46,324 - INFO - Индекс перестроен: 43 чанков, 43 файлов
+2026-06-18 13:55:46,327 - INFO - === ЦИКЛ ЗАВЕРШЁН за 12.94 сек ===
+2026-06-18 13:55:46,329 - INFO - Ожидание 2 мин.
+2026-06-18 13:57:46,302 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 13:57:46,305 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 13:57:47,417 - INFO - Запрос по ID 70 (planets) вернул 404. База ищет дальше...
+2026-06-18 13:57:47,422 - INFO - > URL Запроса  https://swapi.py4e.com/api/planets/70/ 
+2026-06-18 13:57:48,837 - INFO - Шифрованная статья сохранена: Vulture_Droid.md
+2026-06-18 13:57:49,847 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 13:57:59,214 - INFO - Индекс перестроен: 44 чанков, 44 файлов
+2026-06-18 13:57:59,218 - INFO - === ЦИКЛ ЗАВЕРШЁН за 12.92 сек ===
+2026-06-18 13:57:59,223 - INFO - Ожидание 2 мин.
+2026-06-18 13:59:59,190 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 13:59:59,195 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:00:01,650 - INFO - Запрос по ID 63 (species) вернул 404. База ищет дальше...
+2026-06-18 14:00:01,657 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/63/ 
+2026-06-18 14:00:03,099 - INFO - Шифрованная статья сохранена: Wedge_Antilles.md
+2026-06-18 14:00:04,116 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:00:15,360 - INFO - Индекс перестроен: 45 чанков, 45 файлов
+2026-06-18 14:00:15,364 - INFO - === ЦИКЛ ЗАВЕРШЁН за 16.17 сек ===
+2026-06-18 14:00:15,368 - INFO - Ожидание 2 мин.
+2026-06-18 14:02:15,336 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:02:15,340 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:02:16,875 - INFO - Шифрованная статья сохранена: R5-D4.md
+2026-06-18 14:02:20,407 - INFO - Запрос по ID 52 (vehicles) вернул 404. База ищет дальше...
+2026-06-18 14:02:20,412 - INFO - > URL Запроса  https://swapi.py4e.com/api/vehicles/52/ 
+2026-06-18 14:02:20,421 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:02:30,390 - INFO - Индекс перестроен: 46 чанков, 46 файлов
+2026-06-18 14:02:30,394 - INFO - === ЦИКЛ ЗАВЕРШЁН за 15.06 сек ===
+2026-06-18 14:02:30,397 - INFO - Ожидание 2 мин.
+2026-06-18 14:04:30,366 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:04:30,372 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:04:31,634 - INFO - Шифрованная статья сохранена: Swamplight.md
+2026-06-18 14:04:33,670 - INFO - Запрос по ID 50 (starships) вернул 404. База ищет дальше...
+2026-06-18 14:04:33,673 - INFO - > URL Запроса  https://swapi.py4e.com/api/starships/50/ 
+2026-06-18 14:04:33,680 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:04:39,588 - INFO - Индекс перестроен: 47 чанков, 47 файлов
+2026-06-18 14:04:39,592 - INFO - === ЦИКЛ ЗАВЕРШЁН за 9.23 сек ===
+2026-06-18 14:04:39,595 - INFO - Ожидание 2 мин.
+2026-06-18 14:06:39,562 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:06:39,565 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:06:40,874 - INFO - Шифрованная статья сохранена: Rainspire.md
+2026-06-18 14:06:42,888 - INFO - Шифрованная статья сохранена: Wilhuff_Tarkin.md
+2026-06-18 14:06:43,894 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:06:49,576 - INFO - Индекс перестроен: 49 чанков, 49 файлов
+2026-06-18 14:06:49,579 - INFO - === ЦИКЛ ЗАВЕРШЁН за 10.02 сек ===
+2026-06-18 14:06:49,582 - INFO - Ожидание 2 мин.
+2026-06-18 14:08:49,552 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:08:49,554 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:09:01,544 - INFO - Шифрованная статья сохранена: Kryptstrixtron.md
+2026-06-18 14:09:05,831 - INFO - Шифрованная статья сохранена: Emergency_Firespeeder.md
+2026-06-18 14:09:06,841 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:09:17,080 - INFO - Индекс перестроен: 51 чанков, 51 файлов
+2026-06-18 14:09:17,084 - INFO - === ЦИКЛ ЗАВЕРШЁН за 27.53 сек ===
+2026-06-18 14:09:17,090 - INFO - Ожидание 2 мин.
+2026-06-18 14:11:17,067 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:11:17,070 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:11:18,369 - INFO - Шифрованная статья сохранена: Rugor_Nass.md
+2026-06-18 14:11:20,743 - INFO - Шифрованная статья сохранена: Aurum_Unit-7.md
+2026-06-18 14:11:21,752 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:11:28,790 - INFO - Индекс перестроен: 53 чанков, 53 файлов
+2026-06-18 14:11:28,796 - INFO - === ЦИКЛ ЗАВЕРШЁН за 11.73 сек ===
+2026-06-18 14:11:28,799 - INFO - Ожидание 2 мин.
+2026-06-18 14:13:28,770 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:13:28,774 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:13:30,188 - INFO - Шифрованная статья сохранена: H-type_Nubian_yacht.md
+2026-06-18 14:13:33,589 - INFO - Запрос по ID 73 (starships) вернул 404. База ищет дальше...
+2026-06-18 14:13:33,593 - INFO - > URL Запроса  https://swapi.py4e.com/api/starships/73/ 
+2026-06-18 14:13:33,601 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:13:42,268 - INFO - Индекс перестроен: 54 чанков, 54 файлов
+2026-06-18 14:13:42,272 - INFO - === ЦИКЛ ЗАВЕРШЁН за 13.50 сек ===
+2026-06-18 14:13:42,275 - INFO - Ожидание 2 мин.
+2026-06-18 14:15:42,244 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:15:42,247 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:15:43,557 - INFO - Шифрованная статья сохранена: Raddaugh_Gnasp_fluttercraft.md
+2026-06-18 14:15:45,604 - INFO - Шифрованная статья сохранена: TIE_LN_starfighter.md
+2026-06-18 14:15:46,612 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:15:52,959 - INFO - Индекс перестроен: 56 чанков, 56 файлов
+2026-06-18 14:15:52,962 - INFO - === ЦИКЛ ЗАВЕРШЁН за 10.72 сек ===
+2026-06-18 14:15:52,964 - INFO - Ожидание 2 мин.
+2026-06-18 14:17:52,934 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:17:52,937 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:17:54,203 - INFO - Запрос по ID 5 (vehicles) вернул 404. База ищет дальше...
+2026-06-18 14:17:54,215 - INFO - > URL Запроса  https://swapi.py4e.com/api/vehicles/5/ 
+2026-06-18 14:17:55,525 - INFO - Файл R5-D4.md уже существует
+2026-06-18 14:17:55,534 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:18:06,470 - INFO - Индекс перестроен: 56 чанков, 56 файлов
+2026-06-18 14:18:06,473 - INFO - === ЦИКЛ ЗАВЕРШЁН за 13.54 сек ===
+2026-06-18 14:18:06,476 - INFO - Ожидание 2 мин.
+2026-06-18 14:20:08,860 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:20:08,863 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:20:09,909 - INFO - Запрос по ID 61 (species) вернул 404. База ищет дальше...
+2026-06-18 14:20:09,913 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/61/ 
+2026-06-18 14:20:11,143 - INFO - Запрос по ID 65 (vehicles) вернул 404. База ищет дальше...
+2026-06-18 14:20:11,147 - INFO - > URL Запроса  https://swapi.py4e.com/api/vehicles/65/ 
+2026-06-18 14:20:11,159 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:20:19,478 - INFO - Индекс перестроен: 56 чанков, 56 файлов
+2026-06-18 14:20:19,483 - INFO - === ЦИКЛ ЗАВЕРШЁН за 10.62 сек ===
+2026-06-18 14:20:19,488 - INFO - Ожидание 2 мин.
+2026-06-18 14:22:24,835 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:22:24,837 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:22:25,717 - INFO - Шифрованная статья сохранена: Jabba_Desilijic_Tiure.md
+2026-06-18 14:22:32,356 - INFO - Запрос по ID 42 (species) вернул 404. База ищет дальше...
+2026-06-18 14:22:32,361 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/42/ 
+2026-06-18 14:22:32,368 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:22:38,011 - INFO - Индекс перестроен: 57 чанков, 57 файлов
+2026-06-18 14:22:38,013 - INFO - === ЦИКЛ ЗАВЕРШЁН за 13.18 сек ===
+2026-06-18 14:22:38,015 - INFO - Ожидание 2 мин.
+2026-06-18 14:24:43,491 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:24:43,558 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:24:47,694 - INFO - Шифрованная статья сохранена: Stellan_Ironhand.md
+2026-06-18 14:24:51,179 - INFO - Запрос по ID 84 (starships) вернул 404. База ищет дальше...
+2026-06-18 14:24:51,283 - INFO - > URL Запроса  https://swapi.py4e.com/api/starships/84/ 
+2026-06-18 14:24:51,369 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:25:04,878 - INFO - Индекс перестроен: 58 чанков, 58 файлов
+2026-06-18 14:25:04,881 - INFO - === ЦИКЛ ЗАВЕРШЁН за 21.39 сек ===
+2026-06-18 14:25:04,884 - INFO - Ожидание 2 мин.
+2026-06-18 14:27:10,406 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:27:10,447 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:27:11,307 - INFO - Запрос по ID 79 (starships) вернул 404. База ищет дальше...
+2026-06-18 14:27:11,316 - INFO - > URL Запроса  https://swapi.py4e.com/api/starships/79/ 
+2026-06-18 14:27:12,020 - INFO - Шифрованная статья сохранена: Mornok_Fireshadow.md
+2026-06-18 14:27:13,030 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:27:35,440 - INFO - Индекс перестроен: 59 чанков, 59 файлов
+2026-06-18 14:27:35,465 - INFO - === ЦИКЛ ЗАВЕРШЁН за 25.06 сек ===
+2026-06-18 14:27:35,478 - INFO - Ожидание 2 мин.
+2026-06-18 14:29:41,174 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:29:41,731 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:29:47,349 - INFO - Запрос по ID 65 (vehicles) вернул 404. База ищет дальше...
+2026-06-18 14:29:47,837 - INFO - > URL Запроса  https://swapi.py4e.com/api/vehicles/65/ 
+2026-06-18 14:29:49,557 - INFO - Шифрованная статья сохранена: Vortexquadgor.md
+2026-06-18 14:29:50,570 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:30:18,630 - INFO - Индекс перестроен: 60 чанков, 60 файлов
+2026-06-18 14:30:18,637 - INFO - === ЦИКЛ ЗАВЕРШЁН за 37.46 сек ===
+2026-06-18 14:30:18,651 - INFO - Ожидание 2 мин.
+2026-06-18 14:32:24,341 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:32:24,345 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:32:24,973 - INFO - Запрос по ID 38 (species) вернул 404. База ищет дальше...
+2026-06-18 14:32:24,979 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/38/ 
+2026-06-18 14:32:25,549 - INFO - Запрос по ID 59 (species) вернул 404. База ищет дальше...
+2026-06-18 14:32:25,558 - INFO - > URL Запроса  https://swapi.py4e.com/api/species/59/ 
+2026-06-18 14:32:25,572 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:32:34,780 - INFO - Индекс перестроен: 60 чанков, 60 файлов
+2026-06-18 14:32:34,783 - INFO - === ЦИКЛ ЗАВЕРШЁН за 10.44 сек ===
+2026-06-18 14:32:34,785 - INFO - Ожидание 2 мин.
+2026-06-18 14:34:40,499 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:34:40,502 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:34:41,085 - INFO - Шифрованная статья сохранена: X-34_landspeeder.md
+2026-06-18 14:34:42,779 - INFO - Шифрованная статья сохранена: Biggs_Darklighter.md
+2026-06-18 14:34:43,788 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:34:52,310 - INFO - Индекс перестроен: 62 чанков, 62 файлов
+2026-06-18 14:34:52,313 - INFO - === ЦИКЛ ЗАВЕРШЁН за 11.81 сек ===
+2026-06-18 14:34:52,316 - INFO - Ожидание 2 мин.
+2026-06-18 14:36:58,066 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:36:58,069 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:36:58,616 - INFO - Шифрованная статья сохранена: Lobot.md
+2026-06-18 14:37:00,228 - INFO - Шифрованная статья сохранена: Bib_Fortuna.md
+2026-06-18 14:37:01,239 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:37:11,442 - INFO - Индекс перестроен: 64 чанков, 64 файлов
+2026-06-18 14:37:11,446 - INFO - === ЦИКЛ ЗАВЕРШЁН за 13.38 сек ===
+2026-06-18 14:37:11,449 - INFO - Ожидание 2 мин.
+2026-06-18 14:39:17,149 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:39:17,151 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:39:17,649 - INFO - Шифрованная статья сохранена: Kryptfluxdelta.md
+2026-06-18 14:39:19,205 - INFO - Запрос по ID 82 (vehicles) вернул 404. База ищет дальше...
+2026-06-18 14:39:19,210 - INFO - > URL Запроса  https://swapi.py4e.com/api/vehicles/82/ 
+2026-06-18 14:39:19,218 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:39:25,849 - INFO - Индекс перестроен: 65 чанков, 65 файлов
+2026-06-18 14:39:25,851 - INFO - === ЦИКЛ ЗАВЕРШЁН за 8.70 сек ===
+2026-06-18 14:39:25,854 - INFO - Ожидание 2 мин.
+2026-06-18 14:41:31,662 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:41:31,665 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:41:32,415 - INFO - Шифрованная статья сохранена: Frostfall.md
+2026-06-18 14:41:34,036 - INFO - Запрос по ID 53 (starships) вернул 404. База ищет дальше...
+2026-06-18 14:41:34,045 - INFO - > URL Запроса  https://swapi.py4e.com/api/starships/53/ 
+2026-06-18 14:41:34,057 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:41:41,462 - INFO - Индекс перестроен: 66 чанков, 66 файлов
+2026-06-18 14:41:41,464 - INFO - === ЦИКЛ ЗАВЕРШЁН за 9.80 сек ===
+2026-06-18 14:41:41,467 - INFO - Ожидание 2 мин.
+2026-06-18 14:43:47,169 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:43:47,775 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:43:49,443 - INFO - Шифрованная статья сохранена: Jek_Tono_Porkins.md
+2026-06-18 14:43:52,346 - INFO - Шифрованная статья сохранена: arc-170.md
+2026-06-18 14:43:55,002 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:44:27,677 - INFO - Индекс перестроен: 68 чанков, 68 файлов
+2026-06-18 14:44:27,709 - INFO - === ЦИКЛ ЗАВЕРШЁН за 40.54 сек ===
+2026-06-18 14:44:27,719 - INFO - Ожидание 2 мин.
+2026-06-18 14:46:33,517 - INFO - === ЦИКЛ ОБНОВЛЕНИЯ ===
+2026-06-18 14:46:33,520 - INFO - === ЗАГРУЗКА СТАТЕЙ ИЗ SWAPI ===
+2026-06-18 14:46:34,397 - INFO - Запрос по ID 20 (starships) вернул 404. База ищет дальше...
+2026-06-18 14:46:34,403 - INFO - > URL Запроса  https://swapi.py4e.com/api/starships/20/ 
+2026-06-18 14:46:35,095 - INFO - Шифрованная статья сохранена: Centralis.md
+2026-06-18 14:46:36,104 - INFO - === ПЕРЕИНДЕКСАЦИЯ ===
+2026-06-18 14:46:49,028 - INFO - Индекс перестроен: 69 чанков, 69 файлов
+2026-06-18 14:46:49,031 - INFO - === ЦИКЛ ЗАВЕРШЁН за 15.51 сек ===
+2026-06-18 14:46:49,033 - INFO - Ожидание 2 мин.

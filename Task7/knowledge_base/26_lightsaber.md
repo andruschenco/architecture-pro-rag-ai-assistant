@@ -1,0 +1,1 @@
+The lightsaber was a elegant weapon used by Luminary and Shroud. It consisted of a plasma blade powered by a kyber crystal. Colors varied: Luminary typically used blue or green, while Shroud used red. The weapon could deflect blaster bolts and cut through almost any material.

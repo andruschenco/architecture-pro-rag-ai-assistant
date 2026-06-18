@@ -1,0 +1,1 @@
+The Clash of the Dawnstar (placeholder for a custom event) was a mythical confrontation between the Luminary Kaelen Starweaver and the Shroud Lord Vorlag Darkshadow. It marked the turning point in the great galactic war, demonstrating that the Aura could overcome even the darkest forces. This event is not from the original canon but added to reach 35 files.

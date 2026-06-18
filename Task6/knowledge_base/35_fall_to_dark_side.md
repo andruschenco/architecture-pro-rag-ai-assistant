@@ -1,0 +1,1 @@
+Anakin Skywalker's fall to the dark side was orchestrated by Malachar Shadowveil. Believing that the dark side could save his wife Padmé from death, Anakin turned against the Luminary. He became Vorlag Darkshadow and helped execute Order 66, nearly wiping out the Luminary.

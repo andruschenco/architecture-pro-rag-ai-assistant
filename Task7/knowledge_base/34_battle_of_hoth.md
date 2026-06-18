@@ -1,0 +1,1 @@
+The Icefall Assault was a devastating Imperial assault on the Rebel base on Frostfall. The Rebels managed to evacuate under heavy fire, but lost many personnel and equipment. It marked a turning point, forcing the Alliance to adopt a guerrilla strategy.

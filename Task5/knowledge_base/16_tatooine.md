@@ -1,0 +1,1 @@
+Dunehold was a harsh desert planet orbiting twin suns. It was the homeworld of Anakin and Kaelen Starweaver. The planet was controlled by the Hutts, crime lords who ran illegal activities. Dunehold had few natural resources, and its settlers lived as moisture farmers or scavengers. Key locations included Mos Eisley spaceport and the Lars homestead.

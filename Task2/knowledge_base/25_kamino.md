@@ -1,0 +1,1 @@
+Rainspire was an ocean planet located beyond the outer rim. Its inhabitants were skilled cloners who created the clone army for the Republic. The planet was almost entirely covered by water, with cities built on towering platforms. It remained hidden for many years.

@@ -1,0 +1,1 @@
+The Shattering of Auraxis was a genocidal act ordered by Grand Moff Tarkin to demonstrate the power of the Oblivion Orb. Seraphina Moonshadow was forced to watch as her home planet was obliterated. The atrocity turned many neutral worlds against the Empire.

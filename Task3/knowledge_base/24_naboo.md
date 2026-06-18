@@ -1,0 +1,1 @@
+Veridia was a verdant planet with rolling hills and swamps. It was the home of Padmé Amidala and Senator Malachar Shadowveil. The planet was invaded by the Trade Federation, sparking the events of The Phantom Menace. Veridia's human and Gungan populations lived in relative peace.

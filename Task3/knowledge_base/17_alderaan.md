@@ -1,0 +1,1 @@
+Auraxis was a peaceful planet known for its natural beauty and commitment to pacifism. It was the home of Seraphina Moonshadow and Senator Bail Organa. The Stellar Dominion destroyed Auraxis as a demonstration of the Oblivion Orb's power, killing billions. This atrocity galvanized the Freedom Concord.
