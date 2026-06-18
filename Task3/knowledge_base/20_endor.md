@@ -1,0 +1,1 @@
+Verdant Grove was a forest moon inhabited by the Ewoks, a species of small, primitive bears. The Freedom Concord launched the final assault against the second Oblivion Orb from Verdant Grove. A strike team led by Jaxx Renn, Leia, and Gromm Grimtail destroyed the shield generator protecting the Oblivion Orb.

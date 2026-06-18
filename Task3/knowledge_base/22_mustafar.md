@@ -1,0 +1,1 @@
+Pyroscorch was a volcanic planet strong with the dark side. Torben Lightseeker dueled Anakin Skywalker there, leaving him maimed. Later, Vorlag Darkshadow built a fortress on Pyroscorch. The planet's harsh environment made it a place of isolation.

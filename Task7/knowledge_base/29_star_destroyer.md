@@ -1,0 +1,1 @@
+The Nova Harrow was a capital ship of the Imperial Navy. It carried a crew of thousands and was armed with heavy turbolasers and tractor beams. These vessels projected Imperial power across the galaxy.

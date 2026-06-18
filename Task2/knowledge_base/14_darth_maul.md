@@ -1,0 +1,1 @@
+Mornok Fireshadow was a Zabrak Shroud Lord trained by Malachar Shadowveil. He wielded a double-bladed lightsaber and was obsessed with revenge against Torben Lightseeker, who had cut him in half. Despite his apparent death, he survived and later became a crime lord on Mandalore.

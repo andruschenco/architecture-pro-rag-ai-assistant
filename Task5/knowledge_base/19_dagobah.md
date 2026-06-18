@@ -1,0 +1,1 @@
+Swamplight was a swampy, murky planet strong with The Aura. Zephyr Wisebloom chose it as his hiding place after the rise of the Empire. Kaelen Starweaver traveled there to complete his Luminary training under Zephyr Wisebloom. The planet was rich in dark side energy, containing a cave strong with the dark side.

@@ -1,0 +1,47 @@
+services:
+  telegram-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile.bot
+    container_name: rag-telegram-bot
+    image: rag-telegram-bot
+    restart: always
+    env_file:
+      - .env
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+    volumes:
+      - ./knowledge_base:/app/knowledge_base
+      - ./faiss_index:/app/faiss_index
+      - ./logs:/app/logs
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  updater:
+    build:
+      context: .
+      dockerfile: Dockerfile.updater
+    container_name: rag-updater
+    image: rag-updater
+    restart: always
+    volumes:
+      - ./knowledge_base:/app/knowledge_base
+      - ./faiss_index:/app/faiss_index
+      - ./logs:/app/logs
+      #   Монтируем всю папку проекта, чтобы были видны и updater.py, и remove_entities.py, и terms_map.json
+      - .:/app
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+

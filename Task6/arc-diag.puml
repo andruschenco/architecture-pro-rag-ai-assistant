@@ -1,0 +1,64 @@
+@startuml
+!theme plain
+title Архитектура автоматического обновления базы знаний (Задание 6)
+
+actor "Пользователь" as User
+
+rectangle "Источники данных" as Sources {
+    cloud "SWAPI API\n(starwars.py4e.com)" as SWAPI
+    folder "knowledge_base/" as KB
+}
+
+rectangle "Планировщик" as Scheduler {
+    component "Docker Container\nrag-updater" as Container
+    note right of Container
+        while True:
+            fetch_new_articles()
+            rebuild_index()
+            sleep(120 сек)
+    end note
+}
+
+rectangle "Скрипт updater.py" as Script {
+    component "fetch_new_articles()" as Fetch
+    component "mask_text()" as Mask
+    component "rebuild_index()" as Rebuild
+}
+
+rectangle "Обработка" as Processing {
+    component "TextLoader" as Loader
+    component "RecursiveCharacterTextSplitter" as Splitter
+    component "HuggingFaceEmbeddings" as Embedder
+}
+
+database "FAISS индекс\nfaiss_index/" as Faiss
+
+rectangle "Логирование" as Logging {
+    file "logs/updater.log" as LogFile
+}
+
+User --> Container : docker compose up
+Container --> Fetch : запуск
+SWAPI --> Fetch : HTTP GET /api/{resource}/{id}/
+Fetch --> Mask : шифрование терминов
+Mask --> KB : сохранение .md файла
+Fetch --> Rebuild : вызов
+
+Rebuild --> Loader : чтение файлов
+Loader --> Splitter : разбивка на чанки
+Splitter --> Embedder : генерация эмбеддингов
+Embedder --> Faiss : сохранение индекса
+
+Fetch --> LogFile : логирование
+Rebuild --> LogFile : логирование
+
+note bottom of LogFile
+  Логируются:
+  - время запуска/завершения
+  - количество чанков
+  - количество файлов
+  - ошибки (404, сетевые)
+  - длительность цикла
+end note
+
+@enduml

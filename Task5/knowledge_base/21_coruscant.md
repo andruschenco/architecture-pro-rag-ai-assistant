@@ -1,0 +1,1 @@
+Centralis was the capital planet of the Galactic Republic and later the Stellar Dominion. It was entirely covered by a cityscape and served as the center of galactic government. The Luminary Temple and the Imperial Palace were located on Centralis.

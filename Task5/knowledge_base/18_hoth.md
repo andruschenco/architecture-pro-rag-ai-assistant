@@ -1,0 +1,1 @@
+Frostfall was an ice planet used as a secret base by the Freedom Concord after the destruction of the Oblivion Orb. The base was hidden in a cave system. The Empire discovered it and launched the Icefall Assault, forcing the Rebels to evacuate. The planet was nearly uninhabitable, with dangerous wildlife such as wampas.

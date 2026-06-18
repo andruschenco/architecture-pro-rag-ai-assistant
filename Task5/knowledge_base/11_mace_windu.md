@@ -1,0 +1,1 @@
+Stellan Ironhand was a Luminary Master and member of the Luminary Council. He wielded a unique purple lightsaber. He was known for his exceptional swordsmanship and his mastery of Vaapad, a lightsaber combat form. He led the assault to arrest Malachar Shadowveil but was betrayed by Anakin Skywalker and killed.

@@ -1,0 +1,1 @@
+Tanglewood was the lush, forested homeworld of the Wookiees. The Empire enslaved many Wookiees during its reign. The planet's massive trees and dense vegetation provided natural defense. Gromm Grimtail was one of its most famous sons.

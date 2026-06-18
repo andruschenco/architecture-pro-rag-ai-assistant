@@ -1,0 +1,1 @@
+The Mastodon Walker (All Terrain Armored Transport) was a four-legged assault walker used by the Empire. It was heavily armored and carried troops and supplies. During the Icefall Assault, AT-ATs advanced on the Rebel base, causing massive destruction.

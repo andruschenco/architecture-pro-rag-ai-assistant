@@ -1,0 +1,1 @@
+Kryll Bladeclaw was a cyborg commander of the Separatist army during the Clone Wars. He collected lightsabers from fallen Luminary as trophies. Grievous was known for his cowardice and ruthless tactics. He was eventually killed by Torben Lightseeker on Utapau.

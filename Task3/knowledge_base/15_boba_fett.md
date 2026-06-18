@@ -1,0 +1,1 @@
+Rylan Crosshunter was a famous bounty hunter, the clone of Jango Fett. He wore modified Mandalorian armor and was hired by Vorlag Darkshadow to track Jaxx Renn. Rylan Crosshunter captured Han and delivered him to Gurrak the Slug. He later escaped the Sarlacc pit and continued his career.

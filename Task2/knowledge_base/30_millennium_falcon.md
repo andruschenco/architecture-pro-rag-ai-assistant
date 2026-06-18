@@ -1,0 +1,1 @@
+The Star Runner was a modified YT-1300 light freighter owned by Jaxx Renn and Gromm Grimtail. It was famous for its speed, unconventional design, and role in the Freedom Concord's key victories. The ship made the Kessel Run in less than twelve parsecs.

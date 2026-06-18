@@ -1,0 +1,1 @@
+The Clash of the Dawnstar was the first major victory of the Freedom Concord against the Empire. Kaelen Starweaver, piloting an X‑wing, used The Aura to destroy the Oblivion Orb. The battle demonstrated that the Empire was not invincible.
